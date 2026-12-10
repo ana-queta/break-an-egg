@@ -1,8 +1,9 @@
 const pictures = [
-  "img/IMG_2447.jpg",
-  "img/IMG_2448.jpg",
-  "img/IMG_2449.jpg",
-  "img/IMG_2450.jpg",
+  "img/1.jpg",
+  "img/2.jpg",
+  "img/3.jpg",
+  "img/4.jpg",
+  "img/5.jpg",
 ];
 
 let images = [];
