@@ -1,3 +1,23 @@
-# Título
+# break an egg
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut euismod convallis magna ut pulvinar. Nulla iaculis, metus in semper vestibulum, lorem quam fringilla tellus, eu varius leo dui ac neque. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Sed faucibus ultrices ante, ut suscipit est euismod ut. Duis sit amet dictum turpis. Fusce non turpis porta nisi iaculis eleifend. Donec eget lobortis risus. Proin molestie tincidunt elit. Donec a enim ac neque tristique molestie. Sed nibh massa, dignissim at ipsum non, volutpat aliquam erat. Sed tincidunt quis urna a semper. Phasellus leo orci, imperdiet et ullamcorper non, finibus eu nunc. Duis vel ligula ac orci tincidunt aliquam. Suspendisse potenti. Sed congue lectus at aliquet cursus. 
+"break an egg" é uma narrativa interativa que explora tudo o que sentimos perante um término.
+
+Foi-nos proposto trabalhar com três conceitos diferentes: a instabilidade, a ficção e a fratura. Decidi explorar todos estes conceitos através de um contexto que envolvesse algum tipo de angústia humana.
+
+O término foi selecionado por permitir aplicar cada uma destas camadas de formas bastante distintas:
+
+**ficção:** a perceção do controlo e a ilusão da escolha. A aceitação começa como uma ilusão e, eventualmente, torna-se realidade.
+
+**instabilidade:** refere-se ao estado emocional irrequieto; a autonomia emocional surge como a capacidade de suportar essa instabilidade.
+
+**fratura:** a rutura em si, uma fissura entre o "eu" de antes e o de agora.
+
+**conceitos-chave para o desenvolvimento:** fotografia/ilustração/fotomontagem.
+
+**metodologia:** para este trabalho, propus algumas perguntas a pessoas ao meu redor: que objetos associariam a cada fase de um término por que tenham passado?
+
+das respostas obtidas achei interessante usar as cascas de ovos e um espelho semi-partido. os ovos são frágeis em semelhança a uma relação que está internamente indecisa, um empurrão é o que basta para finalmente "partir", alusão à fratura.
+
+*os ovos são também uma referência à expressão walking on eggshells*
+
+
